@@ -1,7 +1,0 @@
-/.dts
-/docs
-/dist
-/test/fixture
-/test/public
-*.d.ts
-*.ts
