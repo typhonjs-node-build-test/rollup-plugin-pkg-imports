@@ -1,7 +1,7 @@
 {
   "name": "@typhonjs-build-test/rollup-plugin-pkg-imports",
   "description": "Provides Rollup plugins that resolve import specifiers defined in `package.json` that link other NPM packages.",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "author": "Michael Leahy <support@typhonjs.io> (https://github.com/typhonrt)",
   "contributors": [
     "Michael Leahy <support@typhonjs.io> (https://github.com/typhonrt)"
@@ -22,12 +22,12 @@
   },
   "devDependencies": {
     "@typhonjs-build-test/esm-d-ts": "^0.3.0-next.12",
-    "@typhonjs-config/eslint-config": "^0.6.3",
-    "@typhonjs-typedoc/typedoc-pkg": "^0.4.0",
-    "eslint": "^8.57.0"
+    "@typhonjs-config/eslint-config": "^1.0.0-next.2",
+    "@typhonjs-typedoc/typedoc-pkg": "^0.4.2",
+    "eslint": "^10.17.0"
   },
   "peerDependencies": {
-    "rollup": "3.3 - 4"
+    "rollup": "3.3 - 5"
   },
   "engines": {
     "node": ">=18.0"
