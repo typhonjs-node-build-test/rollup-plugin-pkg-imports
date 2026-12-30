@@ -325,7 +325,7 @@ function processOptions(options, rollupOptions, name)
                regexImportKeys.push(globToRegExp(key));
                regexImportValues.push(globToRegExp(importPackage));
             }
-            catch (err) { /**/ }
+            catch { /**/ }
 
             break;
          }
@@ -377,8 +377,6 @@ function processOptions(options, rollupOptions, name)
  */
 function resolveImportId(source, packageObj, replace = false)
 {
-   let result = null;
-
    const options = replace ? { conditions: s_REPLACE_CONDITIONS } : void 0;
 
    try
@@ -391,15 +389,13 @@ function resolveImportId(source, packageObj, replace = false)
          return null;
       }
 
-      result = importPackage;
+      return importPackage;
    }
    catch (err)
    {
       console.warn('@typhonjs-build-test/rollup-plugin-pkg-imports error: Failure to find imports specifier.');
       throw err;
    }
-
-   return result;
 }
 
 /**
@@ -441,7 +437,7 @@ async function resolveImportPath(source, packageObj, exportConditions)
       result = fileURLToPath(moduleResolve(importPackage, import.meta.url,
        exportConditions ? new Set(exportConditions) : new Set(['node', 'import', 'default'])));
    }
-   catch (err)
+   catch
    {
       console.warn(`@typhonjs-build-test/rollup-plugin-pkg-imports error: Failure to resolve '${
        importPackage}' from import specifier '${source}'.`);
