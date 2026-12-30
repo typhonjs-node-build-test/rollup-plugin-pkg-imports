@@ -1,4 +1,7 @@
 # Changelog
+## 0.8.1 release (minor)
+- Peer dependency bumps.
+
 ## 0.8.0 release (minor)
 - Fix for `@es-joy/resolve.exports` exception for `importsLocal` when missing `replace` condition.
 
